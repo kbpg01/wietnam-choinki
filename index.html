@@ -217,13 +217,16 @@ figcaption a{color:var(--muted)}
 .wide{margin-inline:calc((760px - min(1040px,100vw - 40px))/2);width:min(1040px,100vw - 40px)}
 .photo-grid{margin:30px 0 12px}
 .portrait img{aspect-ratio:3/4;object-fit:cover}
+.masonry{columns:3;column-gap:18px}
+.masonry figure{display:inline-block;width:100%;margin:0 0 18px;break-inside:avoid}
+.masonry figcaption{min-height:0}
 
 /* ---------- tables ---------- */
 .table-wrap{
   overflow-x:auto;background:var(--paper);border:1px solid var(--line);
   border-radius:14px;margin:24px 0 18px;box-shadow:0 12px 28px -24px rgba(40,30,20,.4);
 }
-table{width:100%;border-collapse:collapse;font-family:var(--sans);font-size:.84rem;line-height:1.45}
+table{width:100%;min-width:620px;border-collapse:collapse;font-family:var(--sans);font-size:.84rem;line-height:1.45}
 th,td{text-align:left;padding:11px 14px;vertical-align:top;border-bottom:1px solid #ebe2d4}
 th{background:#f1ebdf;color:#4b4034;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;font-weight:700;white-space:nowrap}
 tr:last-child td{border-bottom:0}
@@ -260,6 +263,7 @@ footer strong{color:#fff}
   body{font-size:18px}
   .stats{grid-template-columns:repeat(2,1fr)}
   .grid-3{grid-template-columns:repeat(2,1fr)}
+  .masonry{columns:2}
   .wide{margin-inline:0;width:100%}
   .toc{grid-template-columns:1fr;gap:6px}
   .sources{grid-template-columns:1fr}
@@ -274,6 +278,7 @@ footer strong{color:#fff}
   .grid-2,.grid-4{grid-template-columns:1fr}
   .grid-3{grid-template-columns:1fr}
   .grid-3 img{aspect-ratio:4/3}
+  .masonry{columns:1}
   .hero h1{font-size:2.2rem}
   .lead::first-letter{font-size:3.6em}
   th,td{padding:9px 11px}
@@ -462,7 +467,7 @@ footer strong{color:#fff}
     </div>
     <p class="table-note">Rekordy materiałowe pochodzą głównie z VietKings lub relacji mediów; dla 2026 r. to często „nowości” i rekordy lokalne, a nie certyfikaty międzynarodowe.</p>
 
-    <div class="photo-grid grid-3">
+    <div class="photo-grid masonry">
       <figure>
         <img src="assets/hoian-2018.jpg" width="1024" height="683" loading="lazy" alt="Choinka z lampionów w Hội An z Mikołajami na rowerach, 2018">
         <figcaption><b>20 m z lampionów, Hội An, 2018.</b> Rekord „Cây thông đèn lồng lớn nhất Việt Nam”. Źródło: <a href="https://vietnammoi.vn/dip-le-2021-cung-ngam-nhin-lai-5-cay-thong-lon-nhat-viet-nam-qua-cac-mua-noel-20211221152308797.htm" target="_blank" rel="noopener">VietNamMoi</a>.</figcaption>
